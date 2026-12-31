@@ -1,7 +1,3 @@
-# Local dataset copies (third-party material)
-KDDTrain+.txt
-KDDTest+.txt
-
 # Generated plots from a fresh execution
 figure1_dt_matrix.png
 figure2_rf_matrix.png

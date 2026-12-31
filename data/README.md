@@ -5,9 +5,9 @@ This project uses the two original NSL-KDD benchmark text files:
 - `KDDTrain+.txt` (125,973 records)
 - `KDDTest+.txt` (22,544 records)
 
-The files are third-party data and are not committed to this repository. If you already have the original project archive, take both files from it. Otherwise, obtain the dataset from an authorized source, subject to its terms. The academic report cited the public [HoaNP/NSL-KDD-DataSet mirror](https://github.com/HoaNP/NSL-KDD-DataSet); the [original UNB Canadian Institute for Cybersecurity NSL-KDD page](https://www.unb.ca/cic/datasets/nsl.html) now indicates that its dataset downloads are unavailable. The mirror is provided as a source reference, not a statement of a redistribution license.
+Both original NSL-KDD dataset files are included in this repository in accordance with the dataset's redistribution terms. The required dataset attribution and academic citation are provided below. The academic report cited the public [HoaNP/NSL-KDD-DataSet mirror](https://github.com/HoaNP/NSL-KDD-DataSet); the [original UNB Canadian Institute for Cybersecurity NSL-KDD page](https://www.unb.ca/cic/datasets/nsl.html) now indicates that its dataset downloads are unavailable. The mirror is provided as a source reference, not a statement of a redistribution license.
 
-Place the files directly in this directory with their exact names:
+The original dataset files are provided in this directory:
 
 ```text
 data/
@@ -34,3 +34,9 @@ Each row has 43 fields: 41 input features, the attack/normal label, and a diffic
 Tavallaee, M., Bagheri, E., Lu, W., & Ghorbani, A. A. (2009). *A detailed analysis of the KDD CUP 99 data set.* Proceedings of the 2009 IEEE Symposium on Computational Intelligence for Security and Defense Applications. https://doi.org/10.1109/CISDA.2009.5356528
 
 The dataset and any related third-party material remain subject to their respective source terms.
+
+## Dataset License
+
+You may redistribute, republish, and mirror the ISCX NSL-KDD dataset in any form. However, any use or redistribution of the data must include a citation to the NSL-KDD dataset and the referenced research paper.
+
+The NSL-KDD dataset is distributed under its respective terms and is not covered by the copyright notice applicable to the author's original project contributions.

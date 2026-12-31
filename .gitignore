@@ -1,0 +1,24 @@
+# Local dataset copies (third-party material)
+KDDTrain+.txt
+KDDTest+.txt
+
+# Generated plots from a fresh execution
+figure1_dt_matrix.png
+figure2_rf_matrix.png
+figure3_feature_importance.png
+/data/*.log
+
+# Python environment and caches
+.venv/
+venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local editor / system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,22 @@
+Loading data...
+Processing data (Converting categorical variables)...
+Training models. Please wait...
+
+--- Calculating Results ---
+
+Decision Tree Performance:
+Accuracy : 0.7885
+Precision: 0.9665
+Recall   : 0.6511
+F1-Score : 0.7781
+Training Time: 0.91 seconds
+
+Random Forest Performance:
+Accuracy : 0.7707
+Precision: 0.9662
+Recall   : 0.6188
+F1-Score : 0.7544
+Training Time: 2.04 seconds
+
+Generating and saving plots as PNG...
+Process complete! Plots (figure1_dt_matrix.png, figure2_rf_matrix.png, figure3_feature_importance.png) have been saved.

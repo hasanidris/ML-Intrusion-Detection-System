@@ -58,7 +58,7 @@ Each original row contains 41 network traffic features, an attack-type/normal la
 
 The supplied records include 17 attack labels occurring in the test file but absent from the training file. The evaluated recall is aggregate binary recall over the full test set, not a distinct measure for the previously unseen attack labels.
 
-The raw third-party files are not included in this repository. See [data setup, source references and SHA-256 checksums](data/README.md).
+The original NSL-KDD training and testing datasets are included in this repository. See [dataset documentation, source references and SHA-256 checksums](data/README.md).
 
 ## Methodology
 
@@ -106,7 +106,9 @@ ML-Intrusion-Detection-System/
 ├── src/
 │   └── main.py
 ├── data/
-│   └── README.md
+│   ├── README.md
+│   ├── KDDTrain+.txt
+│   └── KDDTest+.txt
 ├── assets/
 │   ├── decision_tree_matrix.png
 │   ├── random_forest_matrix.png
@@ -154,7 +156,7 @@ Install dependencies:
 python -m pip install -r requirements.txt
 ```
 
-Place `KDDTrain+.txt` and `KDDTest+.txt` inside the `data/` folder, following [the dataset setup instructions](data/README.md). The original script uses relative file paths, so execute it from that folder:
+The required `KDDTrain+.txt` and `KDDTest+.txt` dataset files are already included in the `data/` folder. The original script uses relative file paths, so execute it from that folder:
 
 ```bash
 cd data
